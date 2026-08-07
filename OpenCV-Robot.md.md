@@ -36,3 +36,5 @@ Source code analysis in ROS 2 ensures code reliability, real-time safety, perfor
 * Avoid passwords (esp same for all units)
 
 ## Good Camera: OpenMV.io 
+* Python Programmable
+
